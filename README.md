@@ -1,4 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I’m Arnav
+A high school student who has a love for CS 
+
+---
+
+## 🚀 Focus Areas
+- Object Oriented Programming
+- Data Structures & Algorithms  
+- Competitive Programming (USACO / Codeforces)  
+- Project building & system thinking  
+
+---
+
+## 🧰 Tech Stack
+- C++
+- Python
+- HTML
+- VS Code  GitHub
+
+---
+
 
 <!--
 **tripathiarnav/tripathiarnav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

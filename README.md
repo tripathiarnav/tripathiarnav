@@ -1,23 +1,4 @@
-# 👋 Hi, I’m Arnav
-A high school student who has a love for CS 
 
----
-
-## 🚀 Focus Areas
-- Object Oriented Programming
-- Data Structures & Algorithms  
-- Competitive Programming (USACO / Codeforces)  
-- Project building & system thinking  
-
----
-
-## 🧰 Tech Stack
-- C++
-- Python
-- HTML
-- VS Code  GitHub
-
----
 
 
 <!--
